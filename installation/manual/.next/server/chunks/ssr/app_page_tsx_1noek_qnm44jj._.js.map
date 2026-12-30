@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../app/page.tsx"],"sourcesContent":["export default function Page() {\n  return <h1>Hello, Next.js!</h1>;\n}\n"],"names":["Page"],"mappings":"iCAAe,SAASA,EACtB,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,UAAG,mBACb"}},
-    {"offset": {"line": 0, "column": 137}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 144}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 172}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}
