@@ -34,7 +34,7 @@ Il comando `npm run dev` avvia il server di sviluppo su `http://localhost:3000`.
 
 | Cartella | Capitolo | Che cosa mostra |
 | --- | --- | --- |
-| `installazione/manuale` | Installazione | Un progetto Next.js creato a mano |
+| `installation/manual` | Installazione | Un progetto Next.js creato a mano |
 | `catch-all-segment` | Segmento catch-all | Una rotta `[[...product]]` |
 | `correggere-l-errore` | Gestione degli errori | Un `error.tsx` con il componente `ErrorPage` |
 | `dynamic-routes` | Rotte dinamiche | Una rotta `blog/[slug]` |
@@ -53,17 +53,21 @@ Il comando `npm run dev` avvia il server di sviluppo su `http://localhost:3000`.
 | `styling` | Styling | CSS module, Sass e Tailwind 4 nello stesso progetto |
 | `cache-components` | Rendering | `"use cache"`, `cacheLife` e `Suspense` |
 | `rendering` | Rendering | Cookie letti alla richiesta, `updateTag` in una server action |
-| `variabili-ambiente` | Variabili d'ambiente | `.env`, `.env.local`, `NEXT_PUBLIC_` e `server-only` |
+| `environment-variables` | Variabili d'ambiente | `.env`, `.env.local`, `NEXT_PUBLIC_` e `server-only` |
 | `form-server-actions` | Form e server action | Un modulo con `useActionState` e validazione sul server |
-| `auth-sessioni` | Autenticazione | Login con sessione firmata e `proxy.ts` |
-| `database-dati` | Database | Appunti per utente con SQLite |
+| `auth-sessions` | Autenticazione | Login con sessione firmata e `proxy.ts` |
+| `database` | Database | Appunti per utente con SQLite |
 | `deploy-self-hosting` | Deploy | Modalità `standalone` e variabili al deploy |
-| `immagini` | Immagini | `next/image` con un'immagine importata |
+| `images` | Immagini | `next/image` con un'immagine importata |
 | `metadata-seo` | Metadati e SEO | Metadati, sitemap e `robots.txt` |
-| `internazionalizzazione` | Internazionalizzazione | Lingua nell'indirizzo e dizionario tipizzato |
+| `internationalization` | Internazionalizzazione | Lingua nell'indirizzo e dizionario tipizzato |
 | `test-next` | Test | Una funzione con test in Vitest |
 | `performance` | Performance | Caricamento differito di un componente con `next/dynamic` |
 | `react-compiler` | React Compiler | `reactCompiler: true` e il plugin Babel |
+| `styling-bootstrap` | Styling | Bootstrap importato nel layout |
+| `conditional-routes` | Rotte condizionali | Dashboard o login scelti nel layout con un cookie |
+| `route-handlers` | Route handler | API con GET, POST, cookie, redirect e CORS |
+| `parallel-routes-state` | Rotte parallele | Slot con stato di navigazione e `useSelectedLayoutSegment` |
 
 ## Il server del progetto di streaming
 

@@ -1,0 +1,6 @@
+{
+  "onBeforeCommit": "",
+  "onAfterCommit": "",
+  "pushAfterCommit": false,
+  "mainBranch": "main"
+}
